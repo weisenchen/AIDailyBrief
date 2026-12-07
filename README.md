@@ -5,7 +5,7 @@ Text + Audio | Bilingual (English & 中文)
 
 ## 📅 Latest Brief
 
-**Latest:** [2026-12-06.md](briefs/2026-12-06.md) · [🎧 中文](audio/2026-12-06_zh.mp3) · [🎧 EN](audio/2026-12-06_en.mp3)
+**Latest:** [2026-12-07.md](briefs/2026-12-07.md) · [🎧 中文](audio/2026-12-07_zh.mp3) · [🎧 EN](audio/2026-12-07_en.mp3)
 
 ---
 
@@ -13,6 +13,7 @@ Text + Audio | Bilingual (English & 中文)
 
 | Date | Text | Audio |
 |------|------|-------|
+| 2026-12-07 | [AI Trends + AI Safety（雙語）](briefs/2026-12-07.md) | [🎧 中文](audio/2026-12-07_zh.mp3) · [🎧 EN](audio/2026-12-07_en.mp3) |
 | 2026-12-06 | [AI Trends + AI Safety（雙語）](briefs/2026-12-06.md) | [🎧 中文](audio/2026-12-06_zh.mp3) · [🎧 EN](audio/2026-12-06_en.mp3) |
 | 2026-12-05 | [AI Trends + AI Safety（雙語）](briefs/2026-12-05.md) | [🎧 中文](audio/2026-12-05_zh.mp3) · [🎧 EN](audio/2026-12-05_en.mp3) |
 | 2026-12-04 | [AI Trends + AI Safety（雙語）](briefs/2026-12-04.md) | [🎧 中文](audio/2026-12-04_zh.mp3) · [🎧 EN](audio/2026-12-04_en.mp3) |
